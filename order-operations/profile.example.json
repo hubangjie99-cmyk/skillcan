@@ -10,7 +10,12 @@
     "credential_reference": "",
     "oms_adapter": "",
     "channel_map": "",
-    "shared_parcel_register": ""
+    "shared_parcel_register": "",
+    "parcel_key_source": "",
+    "reservation_backend": "",
+    "shoe_channel": "LP0496",
+    "battery_shoe_channel": "LP0551",
+    "hat_clothing_channel": "LP0358"
   },
   "employee_whatsapp": {
     "provider": "阿里云",
@@ -35,5 +40,12 @@
     "account": "",
     "inquiry_filter": ""
   },
-  "verified_stages": {}
+  "verified_stages": {},
+  "finance": {
+    "fx_source": "Skyee",
+    "daily_quote_reference": "",
+    "manual_price_source": "",
+    "billed_freight_source": "getBill",
+    "order_to_waybill_register": ""
+  }
 }
