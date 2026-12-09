@@ -39,7 +39,8 @@
   },
   "verified_stages": {},
   "finance": {
-    "fx_source": "Skyee",
+    "fx_source": "Skyee 官方",
+    "fx_fallback_source": "中国银行官方",
     "daily_quote_reference": "",
     "manual_price_source": "",
     "billed_freight_source": "getBill",
