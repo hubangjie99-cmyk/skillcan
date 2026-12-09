@@ -1,0 +1,4 @@
+interface:
+  display_name: "半自动订单经营工作流"
+  short_description: "配置员工账号并接续询盘、收款、采购备货、打单通知与利润核算"
+  default_prompt: "用 $order-operations 核对当前账号的已有配置，告诉我哪些阶段可以开始。"

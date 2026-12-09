@@ -1,0 +1,39 @@
+{
+  "employee": {
+    "alias": "",
+    "timezone": "Asia/Shanghai",
+    "business_phone": "",
+    "customer_language": ""
+  },
+  "shared_logistics": {
+    "provider": "极易通",
+    "credential_reference": "",
+    "oms_adapter": "",
+    "channel_map": "",
+    "shared_parcel_register": ""
+  },
+  "employee_whatsapp": {
+    "provider": "阿里云",
+    "credential_reference": "",
+    "archive_config": "",
+    "archive_path": "",
+    "sync_entry": "",
+    "send_entry": "",
+    "receipts": ""
+  },
+  "business_files": {
+    "ledger": "",
+    "employee_packing": "",
+    "order_master": "",
+    "supplier_reports": "",
+    "product_images": "",
+    "mixed_items": "",
+    "price_cost_rules": "",
+    "checkpoint_folder": ""
+  },
+  "gmail_optional": {
+    "account": "",
+    "inquiry_filter": ""
+  },
+  "verified_stages": {}
+}
